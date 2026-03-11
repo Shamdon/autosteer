@@ -120,7 +120,7 @@
     "storybook": "^9.1.1",
     "tailwind-merge": "^3.3.1",
     "tailwindcss": "^3.4.0",
-    "tar": "^7.4.3",
+    "tar": "^7.5.11",
     "ts-jest": "^29.1.2",
     "ts-morph": "^26.0.0",
     "ts-node": "^10.9.2",
